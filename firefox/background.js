@@ -1,16 +1,39 @@
-browser.contextMenus.create({
-    id: "searchOnTwitter",
-    title: "Search on x(Twitter)",
-    contexts: ["selection"]
-});
+const MENU_ID = "searchOnTwitter";
+const SEARCH_URL = "https://x.com/search";
 
-browser.contextMenus.onClicked.addListener(contextMenuAction);
+browser.runtime.onInstalled.addListener(createMenu);
+// Also refresh on startup so the title follows the browser language.
+browser.runtime.onStartup.addListener(createMenu);
+browser.contextMenus.onClicked.addListener(searchSelection);
 
-function contextMenuAction(info, tab){
-    if (info.menuItemId !== "searchOnTwitter") {
+async function createMenu() {
+    // Remove first: creating an existing id again raises an error.
+    await browser.contextMenus.removeAll();
+    browser.contextMenus.create({
+        id: MENU_ID,
+        title: browser.i18n.getMessage("menuTitle"),
+        contexts: ["selection"]
+    });
+}
+
+function buildSearchUrl(text) {
+    // Encode the text, otherwise characters such as # and & break the query.
+    return `${SEARCH_URL}?q=${encodeURIComponent(text)}&src=typed_query`;
+}
+
+function searchSelection(info, tab) {
+    if (info.menuItemId !== MENU_ID) {
         return;
     }
-    const url = "https://twitter.com/search?q="+ info.selectionText+ "&src=typed_query";
+    const text = (info.selectionText ?? "").trim();
+    if (!text) {
+        return;
+    }
 
-    browser.tabs.create({url:url});
+    const options = { url: buildSearchUrl(text) };
+    // Open next to the current tab when there is one.
+    if (tab?.index >= 0) {
+        options.index = tab.index + 1;
+    }
+    browser.tabs.create(options);
 }

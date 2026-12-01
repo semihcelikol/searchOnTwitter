@@ -1,8 +1,9 @@
 {
     "manifest_version": 3,
-    "name":"Search on x(Twitter)",
-    "description": "Selected text Search on x(Twitter)",
-    "version": "1.1",
+    "name": "__MSG_extName__",
+    "description": "__MSG_extDescription__",
+    "version": "1.2",
+    "default_locale": "en",
     "author": "Semih Çelikol",
     "homepage_url": "https://semihcelikol.com",
     "developer": {
@@ -11,16 +12,24 @@
     },
     "browser_specific_settings": {
         "gecko": {
-        "id": "{71269f46-09ce-4c6a-bdcc-9aee9938c0de}"
+            "id": "{71269f46-09ce-4c6a-bdcc-9aee9938c0de}"
         }
     },
     "icons": {
+        "16": "icons/16.png",
+        "32": "icons/32.png",
         "48": "icons/48.png",
         "64": "icons/64.png",
         "96": "icons/96.png",
         "128": "icons/128.png"
     },
-    "permissions": ["contextMenus"],
+    "permissions": [
+        "contextMenus"
+    ],
+    "options_ui": {
+        "page": "options.html",
+        "open_in_tab": false
+    },
     "background": {
         "scripts": [
             "background.js"

@@ -1,0 +1,62 @@
+{
+    "extName": {
+        "message": "Buscar en X (Twitter)"
+    },
+    "extDescription": {
+        "message": "Selecciona un texto, haz clic derecho y búscalo en X (Twitter)."
+    },
+    "menuTitle": {
+        "message": "Buscar en X (Twitter)"
+    },
+    "howToTitle": {
+        "message": "Cómo se usa"
+    },
+    "howToText": {
+        "message": "Selecciona un texto de la página, haz clic derecho y elige «Buscar en X (Twitter)»."
+    },
+    "moreExtensionsTitle": {
+        "message": "Más extensiones"
+    },
+    "ytnorecsText": {
+        "message": "Oculta las recomendaciones al final de los vídeos de YouTube."
+    },
+    "charcounterText": {
+        "message": "Cuenta los caracteres del texto seleccionado."
+    },
+    "d365Text": {
+        "message": "Abre SysTableBrowser para cualquier tabla de Dynamics 365 F&O."
+    },
+    "allExtensions": {
+        "message": "Todas las extensiones"
+    },
+    "mobileAppsTitle": {
+        "message": "Aplicaciones móviles"
+    },
+    "moreAppsNote": {
+        "message": "Son aplicaciones independientes y no son necesarias para esta extensión."
+    },
+    "bookcaseText": {
+        "message": "Registra los libros que lees y quieres leer."
+    },
+    "fiseText": {
+        "message": "Registra las películas y series que ves."
+    },
+    "moonkickText": {
+        "message": "Juego arcade de un solo dedo: lleva el balón hasta la luna."
+    },
+    "patchtldrText": {
+        "message": "Lee resúmenes de 30 segundos de las notas de parches de juegos."
+    },
+    "allApps": {
+        "message": "Todas las aplicaciones"
+    },
+    "showMoreApps": {
+        "message": "Mostrar más extensiones y aplicaciones del desarrollador"
+    },
+    "sourceCode": {
+        "message": "Código fuente"
+    },
+    "reportProblem": {
+        "message": "Informar de un problema"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "extName": {
+        "message": "X (Twitter)'da ara"
+    },
+    "extDescription": {
+        "message": "Metni seçin, sağ tıklayın ve X (Twitter)'da arayın."
+    },
+    "menuTitle": {
+        "message": "X (Twitter)'da ara"
+    },
+    "howToTitle": {
+        "message": "Nasıl kullanılır"
+    },
+    "howToText": {
+        "message": "Sayfadaki metni seçin, sağ tıklayın ve \"X (Twitter)'da ara\" seçeneğine tıklayın."
+    },
+    "moreExtensionsTitle": {
+        "message": "Diğer eklentiler"
+    },
+    "ytnorecsText": {
+        "message": "YouTube videolarının sonunda çıkan önerileri gizleyin."
+    },
+    "d365Text": {
+        "message": "Dynamics 365 F&O tablolarını SysTableBrowser ile açın."
+    },
+    "mobileAppsTitle": {
+        "message": "Mobil uygulamalar"
+    },
+    "moreAppsNote": {
+        "message": "Bunlar ayrı uygulamalardır, eklenti için gerekli değildir."
+    },
+    "bookcaseText": {
+        "message": "Okuduğunuz ve okumak istediğiniz kitapları takip edin."
+    },
+    "fiseText": {
+        "message": "İzlediğiniz film ve dizileri takip edin."
+    },
+    "moonkickText": {
+        "message": "Tek parmakla oynanan arcade oyunu: topu aya kadar çıkarın."
+    },
+    "patchtldrText": {
+        "message": "Oyun yama notlarının 30 saniyelik özetlerini okuyun."
+    },
+    "allApps": {
+        "message": "Tüm uygulamalar"
+    },
+    "showMoreApps": {
+        "message": "Geliştiricinin diğer eklentilerini ve uygulamalarını göster"
+    },
+    "sourceCode": {
+        "message": "Kaynak kod"
+    },
+    "reportProblem": {
+        "message": "Sorun bildir"
+    }
+}

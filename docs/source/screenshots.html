@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Store screenshots</title>
+<!-- Illustrated store images. Usage: screenshots.html?lang=ja&scene=1 (scenes: 1, 2, 3, banner) -->
+<style>
+* { box-sizing: border-box; margin: 0; }
+:root { --ink: #0f1419; --muted: #5b6672; --line: #dfe4e9; --accent: #1668e3; --mark: #bcd8ff; }
+body { width: 1280px; height: 800px; overflow: hidden; color: var(--ink); background: #eef2f6;
+  font-family: -apple-system, "Helvetica Neue", "Hiragino Sans", sans-serif; }
+body.banner { height: 400px; }
+.scene { height: 100%; padding: 64px 80px 0; display: flex; flex-direction: column; }
+.brand { display: flex; align-items: center; gap: 14px; font-size: 20px; font-weight: 600; }
+.brand img { width: 44px; height: 44px; }
+h1 { font-size: 54px; line-height: 1.15; letter-spacing: -.025em; margin-top: 26px; }
+:lang(ja) h1 { font-size: 46px; letter-spacing: 0; }
+.sub { font-size: 22px; color: var(--muted); margin-top: 12px; }
+.window { position: relative; flex: 1; margin-top: 40px; background: #fff; border: 1px solid var(--line); border-bottom: 0;
+  border-radius: 16px 16px 0 0; box-shadow: 0 24px 60px #1a2b4526; }
+.bar { display: flex; align-items: center; gap: 8px; height: 52px; padding: 0 20px; border-bottom: 1px solid var(--line); }
+.bar i { width: 12px; height: 12px; border-radius: 50%; background: #cfd6dd; }
+.bar span { flex: 1; margin-left: 16px; height: 30px; border-radius: 8px; background: #f0f3f6; }
+.page { padding: 36px 56px; font-size: 24px; line-height: 1.75; max-width: 1020px; }
+.page b { font-weight: 400; background: var(--mark); padding: 3px 0; }
+.menu { position: absolute; left: 470px; top: 148px; width: 380px; padding: 8px; background: #fff; border: 1px solid #d3d9df;
+  border-radius: 12px; box-shadow: 0 18px 44px #1a2b4538; font-size: 19px; }
+.menu div { padding: 9px 14px; border-radius: 7px; color: #7b8691; }
+.menu .on { display: flex; gap: 12px; align-items: center; color: #fff; background: var(--accent); font-weight: 600; }
+.menu .on img { width: 26px; height: 26px; border-radius: 6px; outline: 1.5px solid #ffffff99; }
+.menu hr { border: 0; border-top: 1px solid var(--line); margin: 6px 8px; }
+.rows { margin-top: 48px; display: grid; gap: 20px; }
+.row { display: grid; grid-template-columns: 1fr 60px 1.5fr; align-items: center; font-size: 32px; }
+.row > * { height: 100px; padding: 0 32px; display: flex; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+.row em { font-style: normal; background: none; border: 0; padding: 0; justify-content: center; color: var(--muted); }
+.row b { font-weight: 400; background: var(--mark); }
+.row .q { font-weight: 600; gap: 18px; }
+.row svg { width: 24px; flex: none; }
+.cards { margin-top: 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 48px 36px; min-height: 400px; }
+.card strong { display: block; font-size: 92px; letter-spacing: -.03em; color: var(--accent); }
+.card h2 { font-size: 30px; margin-top: 18px; }
+.card p { font-size: 23px; line-height: 1.5; color: var(--muted); margin-top: 8px; }
+.banner .scene { padding: 40px 80px; justify-content: center; }
+.banner h1 { font-size: 56px; max-width: 600px; }
+.banner .menu { left: auto; right: 80px; top: 92px; }
+</style>
+<body>
+<script>
+const T = {
+  en: { name: "Search on X (Twitter)", h: ["Select. Right-click. Search.", "Searches exactly what you select", "Small, simple, open source"],
+    s: ["Look up any text on X without copying and pasting.", "Hashtags, symbols and every language work.", "It does one job and stays out of your way."],
+    p: ["People have been sharing photos of the ", "partial solar eclipse", " all morning, and the best ones were taken far from the city."],
+    m: ["Copy", "Select All", "Search on X (Twitter)", "Print Selection"],
+    c: [["1", "One permission", "Only adds an item to the right-click menu."], ["0", "No analytics", "No accounts, ads or trackers in the extension."], ["MIT", "Open source", "Read the code or contribute on GitHub."]] },
+  ja: { name: "X（Twitter）で検索", h: ["選択して、右クリックで検索", "選択した文字をそのまま検索", "小さく、シンプル、オープンソース"],
+    s: ["コピー＆ペーストなしで、すぐにXで検索できます。", "ハッシュタグも記号も日本語も正しく検索します。", "必要なことだけをする拡張機能です。"],
+    p: ["今朝は各地で", "部分日食", "の写真が投稿されています。街から離れた場所で撮影された写真が、特に注目を集めています。"],
+    m: ["コピー", "すべて選択", "X（Twitter）で検索", "選択範囲を印刷"],
+    c: [["1", "権限は1つだけ", "右クリックメニューに項目を追加するだけです。"], ["0", "分析ツールなし", "アカウント登録も広告も追跡もありません。"], ["MIT", "オープンソース", "コードはGitHubで公開しています。"]] },
+  tr: { name: "X (Twitter)'da ara", h: ["Seç. Sağ tıkla. Ara.", "Ne seçtiysen tam olarak onu arar", "Küçük, sade, açık kaynak"],
+    s: ["Kopyala-yapıştır yapmadan metni X'te ara.", "Hashtag'ler, semboller ve tüm diller çalışır.", "Tek bir iş yapar, önüne çıkmaz."],
+    p: ["Sabahtan beri herkes ", "parçalı güneş tutulması", " fotoğraflarını paylaşıyor; en güzelleri şehirden uzakta çekilmiş."],
+    m: ["Kopyala", "Tümünü seç", "X (Twitter)'da ara", "Seçimi yazdır"],
+    c: [["1", "Tek izin", "Yalnızca sağ tık menüsüne bir öğe ekler."], ["0", "Analitik yok", "Eklentide hesap, reklam veya izleyici yok."], ["MIT", "Açık kaynak", "Kodu incele veya GitHub'da katkı ver."]] },
+  es: { name: "Buscar en X (Twitter)", h: ["Selecciona. Clic derecho. Busca.", "Busca justo lo que seleccionas", "Pequeña, sencilla y de código abierto"],
+    s: ["Busca cualquier texto en X sin copiar y pegar.", "Funciona con hashtags, símbolos y todos los idiomas.", "Hace una sola cosa y no molesta."],
+    p: ["Desde esta mañana se comparten fotos del ", "eclipse solar parcial", " y las mejores se tomaron lejos de la ciudad."],
+    m: ["Copiar", "Seleccionar todo", "Buscar en X (Twitter)", "Imprimir selección"],
+    c: [["1", "Un solo permiso", "Solo añade una opción al menú contextual."], ["0", "Sin analíticas", "Sin cuentas, anuncios ni rastreadores."], ["MIT", "Código abierto", "Lee el código o contribuye en GitHub."]] }
+};
+const q = new URLSearchParams(location.search), lang = T[q.get("lang")] ? q.get("lang") : "en", scene = q.get("scene") || "1", t = T[lang];
+document.documentElement.lang = lang;
+const icon = '<img src="icon.svg" alt="">';
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const menu = `<div class="menu"><div>${t.m[0]}</div><div>${t.m[1]}</div><hr><div class="on">${icon}${t.m[2]}</div><hr><div>${t.m[3]}</div></div>`;
+const i = scene === "banner" ? 0 : Number(scene) - 1;
+const head = `<div class="brand">${icon}${t.name}</div><h1>${t.h[i]}</h1><p class="sub">${t.s[i]}</p>`;
+const glass = '<svg viewBox="0 0 24 24" fill="none" stroke="#1668e3" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>';
+const body = {
+  1: `<div class="window"><div class="bar"><i></i><i></i><i></i><span></span></div><div class="page">${t.p[0]}<b>${t.p[1]}</b>${t.p[2]}</div>${menu}</div>`,
+  2: `<div class="rows">${["C# & .NET", "#アニメ", "Q&A", "a+b"].map((x) => `<div class="row"><div><b>${esc(x)}</b></div><em>→</em><div class="q">${glass}${esc(x)}</div></div>`).join("")}</div>`,
+  3: `<div class="cards">${t.c.map((c) => `<div class="card"><strong>${c[0]}</strong><h2>${c[1]}</h2><p>${c[2]}</p></div>`).join("")}</div>`,
+  banner: menu
+}[scene];
+if (scene === "banner") document.body.className = "banner";
+document.body.insertAdjacentHTML("beforeend", `<div class="scene">${head}${body}</div>`);
+</script>
+</body>
+</html>

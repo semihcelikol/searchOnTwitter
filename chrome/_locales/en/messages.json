@@ -1,0 +1,56 @@
+{
+    "extName": {
+        "message": "Search on X (Twitter)"
+    },
+    "extDescription": {
+        "message": "Select text, right-click and search it on X (Twitter)."
+    },
+    "menuTitle": {
+        "message": "Search on X (Twitter)"
+    },
+    "howToTitle": {
+        "message": "How to use"
+    },
+    "howToText": {
+        "message": "Select text on a page, right-click it and choose “Search on X (Twitter)”."
+    },
+    "moreExtensionsTitle": {
+        "message": "More extensions"
+    },
+    "ytnorecsText": {
+        "message": "Hide the recommendations shown at the end of YouTube videos."
+    },
+    "d365Text": {
+        "message": "Open SysTableBrowser for any table in Dynamics 365 F&O."
+    },
+    "mobileAppsTitle": {
+        "message": "Mobile apps"
+    },
+    "moreAppsNote": {
+        "message": "These are separate apps and are not needed for this extension."
+    },
+    "bookcaseText": {
+        "message": "Track the books you read and want to read."
+    },
+    "fiseText": {
+        "message": "Track the films and series you watch."
+    },
+    "moonkickText": {
+        "message": "A one-finger arcade game: kick a ball all the way to the moon."
+    },
+    "patchtldrText": {
+        "message": "Read 30-second summaries of game patch notes."
+    },
+    "allApps": {
+        "message": "All apps"
+    },
+    "showMoreApps": {
+        "message": "Show more extensions and apps from the developer"
+    },
+    "sourceCode": {
+        "message": "Source code"
+    },
+    "reportProblem": {
+        "message": "Report a problem"
+    }
+}

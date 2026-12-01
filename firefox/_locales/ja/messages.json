@@ -1,0 +1,62 @@
+{
+    "extName": {
+        "message": "X（Twitter）で検索"
+    },
+    "extDescription": {
+        "message": "テキストを選択して右クリックするだけで、X（Twitter）で検索できます。"
+    },
+    "menuTitle": {
+        "message": "X（Twitter）で検索"
+    },
+    "howToTitle": {
+        "message": "使い方"
+    },
+    "howToText": {
+        "message": "ページ上のテキストを選択して右クリックし、「X（Twitter）で検索」を選びます。"
+    },
+    "moreExtensionsTitle": {
+        "message": "ほかの拡張機能"
+    },
+    "ytnorecsText": {
+        "message": "YouTube動画の最後に表示されるおすすめを非表示にします。"
+    },
+    "charcounterText": {
+        "message": "選択したテキストの文字数を数えます。"
+    },
+    "d365Text": {
+        "message": "Dynamics 365 F&Oの任意のテーブルをSysTableBrowserで開きます。"
+    },
+    "allExtensions": {
+        "message": "すべての拡張機能"
+    },
+    "mobileAppsTitle": {
+        "message": "モバイルアプリ"
+    },
+    "moreAppsNote": {
+        "message": "この拡張機能とは別のアプリです。使用する必要はありません（アプリは英語です）。"
+    },
+    "bookcaseText": {
+        "message": "読んだ本や読みたい本を記録できます。"
+    },
+    "fiseText": {
+        "message": "観ている映画やドラマを記録できます。"
+    },
+    "moonkickText": {
+        "message": "指1本で遊べるアーケードゲーム。ボールを蹴って月を目指します。"
+    },
+    "patchtldrText": {
+        "message": "ゲームのパッチノートを30秒で読める要約で確認できます。"
+    },
+    "allApps": {
+        "message": "すべてのアプリ"
+    },
+    "showMoreApps": {
+        "message": "開発者のほかの拡張機能とアプリを表示する"
+    },
+    "sourceCode": {
+        "message": "ソースコード"
+    },
+    "reportProblem": {
+        "message": "問題を報告"
+    }
+}
